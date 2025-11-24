@@ -1,4 +1,5 @@
 ﻿using Sujet1.Classes;
+
 Chaise chaise1 = new Chaise();
 
 chaise1.Color = "Bleu";
@@ -9,3 +10,6 @@ Chaise chaise2 = new Chaise(3, "Rouge", "Plastique");
 
 Console.WriteLine(chaise1.ToString());
 Console.WriteLine(chaise2.ToString());
+
+
+

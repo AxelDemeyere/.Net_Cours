@@ -61,7 +61,7 @@ public class Salarie
         set => _salaire = value;
     }
 
-    public void SalaireAnnuel()
+    public virtual void SalaireAnnuel()
     {
         int salaireAnnuel = _salaire * 12;
         Console.WriteLine($"Le salaire annuel de {_nom} est de {salaireAnnuel} euros.");
@@ -76,4 +76,8 @@ public class Salarie
     {
         Console.WriteLine($"Le total des salaires est de {_totalSalaire * 12} euros.");
     }
+    
+
+    
+    
 }

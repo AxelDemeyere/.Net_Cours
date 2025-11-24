@@ -1,6 +1,6 @@
 ﻿using Sujet4.Classes;
 
-bool continuer = true;
+Boolean continuer = true;
 
 while (continuer)
 {
