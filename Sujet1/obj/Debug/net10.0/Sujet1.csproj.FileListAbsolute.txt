@@ -1,0 +1,14 @@
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\bin\Debug\net10.0\Sujet1.exe
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\bin\Debug\net10.0\Sujet1.deps.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\bin\Debug\net10.0\Sujet1.runtimeconfig.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\bin\Debug\net10.0\Sujet1.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\bin\Debug\net10.0\Sujet1.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.AssemblyInfoInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.AssemblyInfo.cs
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.csproj.CoreCompileInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\refint\Sujet1.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\Sujet1.genruntimeconfig.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet1\obj\Debug\net10.0\ref\Sujet1.dll
