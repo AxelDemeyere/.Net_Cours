@@ -1,0 +1,15 @@
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\bin\Debug\net10.0\Sujet2.exe
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\bin\Debug\net10.0\Sujet2.deps.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\bin\Debug\net10.0\Sujet2.runtimeconfig.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\bin\Debug\net10.0\Sujet2.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\bin\Debug\net10.0\Sujet2.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.AssemblyInfoInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.AssemblyInfo.cs
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.csproj.CoreCompileInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.sourcelink.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\refint\Sujet2.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\Sujet2.genruntimeconfig.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Sujet2\obj\Debug\net10.0\ref\Sujet2.dll
