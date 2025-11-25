@@ -1,0 +1,15 @@
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\bin\Debug\net10.0\Exo5_Compte_Bancaire.exe
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\bin\Debug\net10.0\Exo5_Compte_Bancaire.deps.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\bin\Debug\net10.0\Exo5_Compte_Bancaire.runtimeconfig.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\bin\Debug\net10.0\Exo5_Compte_Bancaire.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\bin\Debug\net10.0\Exo5_Compte_Bancaire.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.AssemblyInfoInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.AssemblyInfo.cs
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.csproj.CoreCompileInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.sourcelink.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\refint\Exo5_Compte_Bancaire.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\Exo5_Compte_Bancaire.genruntimeconfig.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo5_Compte_Bancaire\obj\Debug\net10.0\ref\Exo5_Compte_Bancaire.dll
