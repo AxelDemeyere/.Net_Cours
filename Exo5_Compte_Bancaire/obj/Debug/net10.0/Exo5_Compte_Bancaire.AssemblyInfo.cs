@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Exo5_Compte_Bancaire")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d6f4b972970b1f891a47cde2d0efab67ac82d6c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+389f640ccbd740a6b565b59bec24f30e9355345c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Exo5_Compte_Bancaire")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Exo5_Compte_Bancaire")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\bin\Debug\net10.0\Exo6_Figure.exe
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\bin\Debug\net10.0\Exo6_Figure.deps.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\bin\Debug\net10.0\Exo6_Figure.runtimeconfig.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\bin\Debug\net10.0\Exo6_Figure.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\bin\Debug\net10.0\Exo6_Figure.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.AssemblyInfoInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.AssemblyInfo.cs
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.csproj.CoreCompileInputs.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.sourcelink.json
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\refint\Exo6_Figure.dll
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.pdb
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\Exo6_Figure.genruntimeconfig.cache
+C:\Users\a.demeyere\Desktop\Cours\DotNet\Exercices\Exo01\Exo6_Figure\obj\Debug\net10.0\ref\Exo6_Figure.dll

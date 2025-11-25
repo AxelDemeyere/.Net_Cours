@@ -10,6 +10,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sujet4", "Sujet4\Sujet4.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exo5_Compte_Bancaire", "Exo5_Compte_Bancaire\Exo5_Compte_Bancaire.csproj", "{CAB7E38F-ED9A-4CA6-9FEF-31B31F30965A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exo6_Figure", "Exo6_Figure\Exo6_Figure.csproj", "{3103FC4A-5DCD-4616-ADF9-2917DA1617DF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{CAB7E38F-ED9A-4CA6-9FEF-31B31F30965A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CAB7E38F-ED9A-4CA6-9FEF-31B31F30965A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CAB7E38F-ED9A-4CA6-9FEF-31B31F30965A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3103FC4A-5DCD-4616-ADF9-2917DA1617DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3103FC4A-5DCD-4616-ADF9-2917DA1617DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3103FC4A-5DCD-4616-ADF9-2917DA1617DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3103FC4A-5DCD-4616-ADF9-2917DA1617DF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
